@@ -3,7 +3,8 @@ name: Deploy static website to GitHub Pages
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -12,7 +13,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: true
 
 jobs:
@@ -20,6 +21,7 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+
     runs-on: ubuntu-latest
 
     steps:
@@ -33,13 +35,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ./msh/calder-lite
-
-      - name: Wait for artifact availability
-        run: sleep 15
-
-      - name: Deploy
-        id: deployment
-        uses: actions/deploy-pages@v4
 
       - name: Deploy
         id: deployment
