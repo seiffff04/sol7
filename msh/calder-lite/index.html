@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!--
+  Erin Calder Lite: free one-page template for photographers.
+
+  Free for personal and commercial use, including unlimited client projects.
+  Free directories may host and redistribute it with credit. No resale.
+  Full terms in LICENSE.md.
+
+  The full Calder theme adds the rest of the pages, the JSON content layer
+  a client can edit through a CMS, and the working parts for this trade:
+  https://mikesmithdesign.co.uk/themes/calder
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Erin Calder Lite : free photographer template</title>
+<meta name="description" content="Erin Calder Lite is a free one-page HTML template for photographers. Full-bleed frames, kinetic serif titles, scroll reveals. Full Astro version available.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css" />
+  </head>
+<body>
+
+<header class="top">
+  <a class="wordmark" href="#top">Seif& Hana</a>
+  <a class="menubtn" href="#contact">Klmeny</a>
+</header>
+
+<main id="top">
+
+  <section class="head">
+    <figure class="head-fig"><img src="img/land-09.jpg" alt="Boats at anchor under a break in storm light" width="1920" height="1216" fetchpriority="high"></figure>
+    <div class="head-row">
+      <h1 class="hero-name">Seif&<br>Hana</h1>
+      <p class="standfirst">A New Year's website originally imagined as a celebration of us, our memories, and everything waiting ahead, eventually taking a different direction and becoming a website to fix our relationship.</p>
+    </div>
+  </section>
+
+  <section class="row">
+    <h2 class="ktitle reveal">Memories</h2>
+    <div class="row-text">
+      <p>Difficult days that nearly brought our story to an end, but also taught us how to hold on, find our way back to each other, and keep going.</p>
+    </div>
+  </section> 
+
+  <div class="frame trio">
+    <figure class="reveal">
+        <img src="img/sea-02.jpeg" alt="Our memories" width="1600" height="1067" loading="lazy">
+        <figcaption>Kona bntklm 3adi baad ma atkhan2na w konty htsbeny baadha bkam youm l shahr kamel</figcaption>
+    </figure>
+
+    <figure class="reveal">
+        <img src="img/land-02.jpeg" alt="Our journey" width="1600" height="1067" loading="lazy">
+        <figcaption>W ana fdlt wraky lhd ma tsalhna w hfdl wraky delwa2ty lghayt ma ntsalh.</figcaption>
+    </figure>
+
+    <figure class="reveal">
+        <img src="img/land-04.jpeg" alt="Our story" width="1100" height="1375" loading="lazy">
+        <figcaption>ablha b asbo3 brdo sbteny 34an msh adra l twtor en hd y3rf w rg3na w a3dna w atklmna 3adi. </figcaption>
+    </figure>
+</div>
+
+  <section class="about-sec">
+    <div class="about-grid">
+      <div class="bio">
+        <h2 class="ktitle reveal">Message</h2>
+        <p>Ana hfdl tol 3omry bhbk w hfdl tol 3omry wraky lhd ma ntsalh el haga el whida ely mmkn tkhleny abtl en kol el toro2 ely ana a3rfha tkon at2flt fe weshy gher kda ana msh ha2dr abtl ahbk w hfdl wraky ayan kan sbna baad kam mara l2ny msh bhb gherk.</p>
+        <p>Ana 3arf en el fatra de msh ahsn haga mne w 3arf eni asrt maaky w eni 45syty ala tol kant rekhma bs de fatra w khlas w ana faaln asef ala t2sery nhytk l2ny mknsh asdy abynlk eni msh fare2 maaya wla kont 3ayz nwsl l hna.</p>
+      </div>
+      <div class="about-fig reveal">
+        <figure><img src="img/portrait.jpeg" alt="Erin Calder in a wool coat, photographed on the coast" width="1100" height="1375" loading="lazy"></figure>
+      </div>
+             <p>ana kont baaml link dh lel new year 34an 3arf enk bthby el hagat de bs ghyrto 34an asal7k</p>
+
+    </div>
+
+
+  </section>
+
+</main>
+
+<div class="closer" id="contact">
+  <figure><img src="img/sea-08.jpeg" alt="The old lido pavilion above the rocks" width="1100" height="1375" loading="lazy"></figure>
+  <div class="closer-card">
+    <p class="btn">I will forever love you & look forward to a lifetime with you.</p>
+  </div>
+</div>
+
+<footer class="foot">
+  <span><b>Seif& Hana</b>, Stay with me forever</span>
+  <span class="foot-links">
+    <a href="tel:+201159363232">011 5936 3232</a>
+    <a href="https://www.instagram.com/seif_elsheikhh?hvrq=d2M0djZoODY3dDNx&utm_source=qr">Seif</a>
+  </span>
+  <span>Dosy 3la raqam aw esmy 34an tklmeny w ntsalh, bhbk</span>
+</footer>
+
+<script src="lenis.min.js"></script>
+<script>
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if (!REDUCED && window.Lenis) {
+  const lenis = new Lenis({ lerp: .09 });
+  (function raf(t) { lenis.raf(t); requestAnimationFrame(raf); })();
+}
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .14 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+if (REDUCED) document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+</script>
+</body>
+</html>
